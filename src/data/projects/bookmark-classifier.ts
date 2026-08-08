@@ -9,8 +9,4 @@ export const bookmarkClassifier: Project = {
   tags: ["Machine Learning", "NLP"],
   component: BookmarkClassifier,
   draft: false,
-  content: `
-# **Bookmark Classifier  Organizing the Web with Machine Learning**
-
-`
 };

@@ -9,8 +9,4 @@ export const matrapin: Project = {
   tags: ["Security"],
   component: Matrapin,
   draft: false,
-  content: `
-# **Matrapin : Secure, memorable PINs powered by Indian languages**
-
-`
 };

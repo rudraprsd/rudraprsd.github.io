@@ -9,8 +9,4 @@ export const awesomeBZ: Project = {
   tags: ["Physics"],
   component: AwesomeBZ,
   draft: false,
-  content: `
-# A modern, interactive tool for visualizing First Brillouin Zones and K-paths in reciprocal space. Built for researchers and students in condensed matter physics.
-
-`
 };

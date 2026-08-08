@@ -17,10 +17,10 @@ const Index = () => {
               <span className="text-accent">Sahu</span>
             </h1>
             <p className="text-sm font-medium tracking-widest uppercase mb-6" style={{ color: 'hsl(24, 60%, 55%)' }}>
-              AI Engineer&nbsp;&nbsp;•&nbsp;&nbsp;Computer Vision&nbsp;&nbsp;•&nbsp;&nbsp;Entrepreneur
+              Entrepreneur&nbsp;&nbsp;•&nbsp;&nbsp;AI Engineer
             </p>
             <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
-              This is the best time to live; I am building the next best time to live.
+              Building something people want.
             </p>
             <div className="flex flex-wrap gap-4 mb-12">
               <Link to="/projects">

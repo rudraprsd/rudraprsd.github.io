@@ -61,9 +61,15 @@ const BlogDetail = () => {
             </div>
           </div>
 
-          <div className="prose-custom">
-            <MarkdownRenderer content={blog.content} />
-          </div>
+          {blog.component ? (
+            <div className="mt-8">
+              <blog.component />
+            </div>
+          ) : (
+            <div className="prose-custom">
+              <MarkdownRenderer content={blog.content || ''} />
+            </div>
+          )}
         </article>
       </main>
 
