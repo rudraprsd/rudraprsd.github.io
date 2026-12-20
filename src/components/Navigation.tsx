@@ -14,7 +14,7 @@ const Navigation = () => {
     { to: "/", label: "Home" },
     { to: "/projects", label: "Projects" },
     { to: "/blog", label: "Blog" },
-    { to: "/gallery", label: "Gallery" },
+    // { to: "/gallery", label: "Gallery" },
   ];
   
   return (
