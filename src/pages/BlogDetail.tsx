@@ -16,7 +16,7 @@ const BlogDetail = () => {
         <Navigation />
         <main className="flex-1 container mx-auto px-6 py-12">
           <div className="text-center">
-            <h1 className="text-4xl font-bold mb-4">Blog Post Not Found</h1>
+            <h1 className="font-display font-normal text-4xl mb-4">Blog Post Not Found</h1>
             <Link to="/blog">
               <Button variant="outline">Back to Blog</Button>
             </Link>
@@ -31,7 +31,7 @@ const BlogDetail = () => {
       <Navigation />
       
       <main className="flex-1">
-        <article className="container mx-auto px-6 py-12 max-w-4xl">
+        <article className="container mx-auto px-6 py-12 max-w-[65ch]">
           <Link to="/blog">
             <Button variant="ghost" size="sm" className="mb-8 gap-2">
               <ArrowLeft className="w-4 h-4" /> Back to Blog
@@ -39,22 +39,22 @@ const BlogDetail = () => {
           </Link>
 
           <div className="mb-8">
-            <div className="flex items-center gap-2 text-sm text-muted-foreground mb-4">
+            <div className="flex items-center gap-2 text-sm text-foreground mb-4">
               <Calendar className="w-4 h-4" />
               <span>{blog.date}</span>
             </div>
             
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">
+            <h1 className="font-display font-normal text-4xl md:text-5xl mb-4 leading-tight">
               {blog.title}
             </h1>
             
-            <p className="text-xl text-muted-foreground mb-6">
+            <p className="text-lg text-foreground mb-6 leading-[1.7]">
               {blog.description}
             </p>
             
             <div className="flex flex-wrap gap-2">
               {blog.tags.map((tag) => (
-                <Badge key={tag} variant="secondary">
+                <Badge key={tag} variant="outline">
                   {tag}
                 </Badge>
               ))}
@@ -62,7 +62,7 @@ const BlogDetail = () => {
           </div>
 
           {blog.component ? (
-            <div className="mt-8">
+            <div className="mt-8 article-body">
               <blog.component />
             </div>
           ) : (

@@ -13,13 +13,12 @@ const Index = () => {
         <section className="container mx-auto px-6 py-24 md:py-32">
           <div className="max-w-3xl">
             <h1 className="text-5xl md:text-6xl font-bold mb-3 leading-tight">
-              Rudra Prasad{" "}
-              <span className="text-accent">Sahu</span>
+              Rudra Prasad Sahu
             </h1>
-            <p className="text-sm font-medium tracking-widest uppercase mb-6" style={{ color: 'hsl(24, 60%, 55%)' }}>
+            <p className="text-sm font-medium tracking-widest uppercase mb-6 text-foreground">
               Entrepreneur&nbsp;&nbsp;•&nbsp;&nbsp;AI Engineer
             </p>
-            <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
+            <p className="text-xl text-foreground mb-8 leading-relaxed">
               Building something people want.
             </p>
             <div className="flex flex-wrap gap-4 mb-12">
@@ -41,7 +40,7 @@ const Index = () => {
                 href="https://github.com/rudraprsd" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="p-3 rounded-lg border border-border hover:border-accent hover:text-accent transition-colors"
+                className="p-3 rounded-lg border border-border hover:bg-foreground hover:text-background transition-colors"
               >
                 <Github className="w-5 h-5" />
               </a>
@@ -49,13 +48,13 @@ const Index = () => {
                 href="https://www.linkedin.com/in/rudra-prasad-sahu/" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="p-3 rounded-lg border border-border hover:border-accent hover:text-accent transition-colors"
+                className="p-3 rounded-lg border border-border hover:bg-foreground hover:text-background transition-colors"
               >
                 <Linkedin className="w-5 h-5" />
               </a>
               <a 
                 href="mailto:rudraprasad01@outlook.com"
-                className="p-3 rounded-lg border border-border hover:border-accent hover:text-accent transition-colors"
+                className="p-3 rounded-lg border border-border hover:bg-foreground hover:text-background transition-colors"
               >
                 <Mail className="w-5 h-5" />
               </a>

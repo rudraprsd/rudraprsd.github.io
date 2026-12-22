@@ -16,6 +16,7 @@ export default {
       fontFamily: {
         sans: ['"JetBrains Mono"', 'monospace'],
         mono: ['"JetBrains Mono"', 'monospace'],
+        display: ['"Caprasimo"', 'serif'],
       },
       colors: {
         border: "hsl(var(--border))",
