@@ -16,7 +16,7 @@ const CREDITS: CreditItem[] = [
   { role: "Directed by", name: "Rudra Prasad Sahu" },
 ];
 
-const CYCLE_DURATION_MS = 34000;
+const CYCLE_DURATION_MS = 30000;
 
 /** Theater-style scrolling credits footer with seamless loop and hover pause. */
 export default function CreditsFooter() {
