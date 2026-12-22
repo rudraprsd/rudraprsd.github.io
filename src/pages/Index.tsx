@@ -1,4 +1,5 @@
 import Navigation from "@/components/Navigation";
+import CreditsFooter from "@/components/CreditsFooter";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -53,6 +54,8 @@ const Index = () => {
           </div>
         </section>
       </main>
+
+      <CreditsFooter />
     </div>
   );
 };
