@@ -7,18 +7,13 @@ interface CreditItem {
 }
 
 const CREDITS: CreditItem[] = [
-  { role: "Directed by", name: "Rudra Prasad Sahu" },
-  { role: "Produced by", name: "Rudra Prasad Sahu" },
-  { role: "Code written by", name: "Rudra Prasad Sahu" },
   { role: "Designed by", name: "Rudra Prasad Sahu" },
-  { role: "Stickman choreography", name: "Rudra Prasad Sahu" },
-  { role: "Bugs introduced by", name: "Rudra Prasad Sahu" },
-  { role: "Bugs fixed by", name: "Also Rudra Prasad Sahu" },
-  { role: "UI / UX consultation", name: "Rudra Prasad Sahu" },
-  { role: "QA & testing", name: "Rudra (on localhost)" },
-  { role: "Executive producer", name: "Rudra Prasad Sahu" },
-  { role: "Coffee & morale", name: "Rudra Prasad Sahu" },
+  { role: "Art & stickman choreography", name: "Rudra Prasad Sahu" },
   { role: "No stickmen were harmed", name: "During the making of this site" },
+  { role: "Special thanks", name: "AI" },
+  { role: "Executive producer", name: "Rudra Prasad Sahu" },
+  { role: "Produced by", name: "Rudra Prasad Sahu" },
+  { role: "Directed by", name: "Rudra Prasad Sahu" },
 ];
 
 const CYCLE_DURATION_MS = 34000;
