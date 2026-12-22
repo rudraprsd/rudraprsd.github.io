@@ -12,15 +12,6 @@ const Index = () => {
         {/* Hero Section */}
         <section className="container mx-auto px-6 py-24 md:py-32">
           <div className="max-w-3xl">
-            <h1 className="text-5xl md:text-6xl font-bold mb-3 leading-tight">
-              Rudra Prasad Sahu
-            </h1>
-            <p className="text-sm font-medium tracking-widest uppercase mb-6 text-foreground">
-              Entrepreneur&nbsp;&nbsp;•&nbsp;&nbsp;AI Engineer
-            </p>
-            <p className="text-xl text-foreground mb-8 leading-relaxed">
-              Building something people want.
-            </p>
             <div className="flex flex-wrap gap-4 mb-12">
               <Link to="/projects">
                 <Button size="lg" className="gap-2">
