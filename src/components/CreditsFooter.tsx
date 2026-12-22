@@ -21,7 +21,7 @@ const CREDITS: CreditItem[] = [
   { role: "No stickmen were harmed", name: "During the making of this site" },
 ];
 
-const CYCLE_DURATION_MS = 24000;
+const CYCLE_DURATION_MS = 34000;
 
 /** Theater-style scrolling credits footer with seamless loop and hover pause. */
 export default function CreditsFooter() {
