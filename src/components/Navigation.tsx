@@ -7,7 +7,7 @@ const Navigation = () => {
         <div className="flex items-center justify-center">
           <Link
             to="/"
-            className="font-display font-normal text-3xl text-foreground hover:opacity-70 transition-opacity"
+            className="font-display font-normal text-4xl text-foreground hover:opacity-70 transition-opacity"
           >
             Rudra.
           </Link>
