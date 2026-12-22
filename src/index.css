@@ -8,8 +8,8 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Refined Warm/Paper Theme */
-    --background: 35 25% 96%;
+    /* Refined Warm/Paper Theme (#FAF8F5) */
+    --background: 36 33.3% 97.1%;
     --foreground: 20 10% 15%;
 
     --card: 35 25% 98%;
@@ -39,7 +39,7 @@ All colors MUST be HSL.
 
     --radius: 0.75rem;
 
-    --sidebar-background: 35 25% 96%;
+    --sidebar-background: 36 33.3% 97.1%;
     --sidebar-foreground: 20 10% 15%;
     --sidebar-primary: 20 10% 15%;
     --sidebar-primary-foreground: 35 25% 96%;
