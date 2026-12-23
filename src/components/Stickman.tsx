@@ -162,16 +162,16 @@ export default function Stickman({
           transition={{ type: "spring", stiffness: 280, damping: 24 }}
         >
           {/* Seated thighs + shins down to the floor */}
-          <path d="M -4 -62 L 36 -62 L 38 -2" />
-          <path d="M 2 -60 L 42 -60 L 44 -2" />
+          <path d="M -6 -58 L 32 -58 L 34 -2" />
+          <path d="M 0 -56 L 38 -56 L 40 -2" />
           {/* Back arm + forearm resting on desk */}
-          <path d="M 8 -124 L 26 -95 L 54 -96" />
+          <path d="M 6 -122 L 24 -94 L 54 -94" />
           {/* Torso slightly leaned forward toward monitor */}
-          <path d="M -2 -62 Q 4 -98 8 -134" />
+          <path d="M -4 -58 Q 2 -94 6 -132" />
           {/* Front arm + hand resting on desk/keyboard */}
-          <path d="M 8 -122 L 30 -92 L 62 -95" />
+          <path d="M 6 -120 L 28 -91 L 62 -93" />
           {/* Head looking forward at the monitor */}
-          <g transform="translate(8, 52)">
+          <g transform="translate(6, 54)">
             <path
               d={STICKMAN_HEAD_PATH}
               transform="translate(-590, -567)"

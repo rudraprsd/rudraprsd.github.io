@@ -5,6 +5,7 @@ import Stickman, { type StickmanPose } from "./Stickman";
 import {
   ABOUT_SOFA_PATHS,
   ABOUT_TV_WINDOW_PATHS,
+  BLOG_CHAIR_PATHS,
   BLOG_PATHS,
   CAR_OFFSET,
   GARAGE_CAR_PATHS,
@@ -23,6 +24,11 @@ import {
 } from "./houseData";
 
 const STROKE = "#262626";
+const PAPER = "#FAF8F5";
+/** Sofa path indices (path113, path114, path116, path117, path119) filled opaque to hide stickman behind sofa. */
+const SOFA_OPAQUE_INDICES = new Set([0, 1, 3, 4, 6]);
+/** Blog chair shell indices (path178, path179) filled opaque to hide stickman thighs/torso inside chair. */
+const BLOG_CHAIR_OPAQUE_INDICES = new Set([0, 1]);
 /** Constant walking speed in SVG viewBox units per second. */
 const WALK_SPEED = 480;
 /** Radians of stride cycle per SVG unit traveled. */
@@ -235,7 +241,7 @@ export default function HouseNavStage() {
   };
 
   return (
-    <section aria-label="House navigation" className="w-full px-6 pb-2">
+    <section aria-label="House navigation" className="w-full px-6 pt-8 pb-2">
       <div className="mx-auto w-full max-w-xl">
         <svg
           viewBox={HOUSE_VIEWBOX}
@@ -311,17 +317,25 @@ export default function HouseNavStage() {
             pose={pose}
           />
 
-          {/* Opaque center hallway wall behind Projects & Blog signposts */}
-          <rect
-            x={765}
-            y={233}
-            width={407}
-            height={367}
-            fill="#FAF8F5"
-            pointerEvents="none"
-          />
+          {/* Opaque structural walls & center hallway wall rendered above stickman */}
+          <g fill={PAPER} pointerEvents="none">
+            {/* Top flat roof slab */}
+            <rect x={114} y={207} width={1661} height={26} />
+            {/* Left & right exterior walls */}
+            <rect x={112} y={207} width={28} height={819} />
+            <rect x={1747} y={207} width={30} height={819} />
+            {/* Bottom foundation slab */}
+            <rect x={112} y={990} width={1665} height={36} />
+            {/* 2nd-floor slab (leaving x=768..980 open for stairs) */}
+            <rect x={138} y={600} width={630} height={28} />
+            <rect x={980} y={600} width={770} height={28} />
+            {/* Center signpost hallway opaque wall */}
+            <rect x={765} y={233} width={407} height={367} />
+            {/* Ground-floor wall between Garage and About */}
+            <rect x={1159} y={628} width={14} height={364} />
+          </g>
 
-          {/* House walls & roof (layer4) + signpost outlines above opaque wall */}
+          {/* House walls (layer4) + signpost outlines above opaque walls */}
           <g
             transform={HOUSE_OFFSET}
             fill="none"
@@ -389,18 +403,28 @@ export default function HouseNavStage() {
             </text>
           </g>
 
-          {/* Living room sofa rendered above stickman for natural seated occlusion */}
+          {/* Opaque Blog chair & About sofa rendered above stickman for natural occlusion */}
           <g
             transform={HOUSE_OFFSET}
-            fill="none"
             stroke={STROKE}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={3}
             pointerEvents="none"
           >
+            {BLOG_CHAIR_PATHS.map((d, idx) => (
+              <path
+                key={`bc-${idx}`}
+                d={d}
+                fill={BLOG_CHAIR_OPAQUE_INDICES.has(idx) ? PAPER : "none"}
+              />
+            ))}
             {ABOUT_SOFA_PATHS.map((d, idx) => (
-              <path key={idx} d={d} />
+              <path
+                key={`sofa-${idx}`}
+                d={d}
+                fill={SOFA_OPAQUE_INDICES.has(idx) ? PAPER : "none"}
+              />
             ))}
           </g>
         </svg>
