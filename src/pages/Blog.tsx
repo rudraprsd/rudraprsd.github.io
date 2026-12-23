@@ -1,4 +1,3 @@
-import Navigation from "@/components/Navigation";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { blogs } from "@/data/blogs";
@@ -37,10 +36,7 @@ const Blog = () => {
   }, [sortOption, blogs]);
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navigation />
-
-      <main className="flex-1 container mx-auto px-6 py-12">
+    <main className="flex-1 container mx-auto px-6 py-8">
         <div className="mb-12">
           <h1 className="font-display font-normal text-4xl mb-4">Blog</h1>
           <p className="text-xl text-foreground">
@@ -93,7 +89,6 @@ const Blog = () => {
           ))}
         </div>
       </main>
-    </div>
   );
 };
 

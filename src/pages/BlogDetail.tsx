@@ -1,5 +1,4 @@
 import { useParams, Link } from "react-router-dom";
-import Navigation from "@/components/Navigation";
 import MarkdownRenderer from "@/components/MarkdownRenderer";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -12,26 +11,20 @@ const BlogDetail = () => {
 
   if (!blog) {
     return (
-      <div className="min-h-screen flex flex-col">
-        <Navigation />
-        <main className="flex-1 container mx-auto px-6 py-12">
-          <div className="text-center">
-            <h1 className="font-display font-normal text-4xl mb-4">Blog Post Not Found</h1>
-            <Link to="/blog">
-              <Button variant="outline">Back to Blog</Button>
-            </Link>
-          </div>
-        </main>
-      </div>
+      <main className="flex-1 container mx-auto px-6 py-8">
+        <div className="text-center">
+          <h1 className="font-display font-normal text-4xl mb-4">Blog Post Not Found</h1>
+          <Link to="/blog">
+            <Button variant="outline">Back to Blog</Button>
+          </Link>
+        </div>
+      </main>
     );
   }
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navigation />
-      
-      <main className="flex-1">
-        <article className="container mx-auto px-6 py-12 max-w-[65ch]">
+    <main className="flex-1">
+      <article className="container mx-auto px-6 py-8 max-w-[65ch]">
           <Link to="/blog">
             <Button variant="ghost" size="sm" className="mb-8 gap-2">
               <ArrowLeft className="w-4 h-4" /> Back to Blog
@@ -72,7 +65,6 @@ const BlogDetail = () => {
           )}
         </article>
       </main>
-    </div>
   );
 };
 
