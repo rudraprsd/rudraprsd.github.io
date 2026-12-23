@@ -404,7 +404,7 @@ export default function HouseNavStage() {
               fontSize={44}
               className="font-display font-normal pointer-events-none"
             >
-              Blog
+              Writings
             </text>
           </g>
 

@@ -38,7 +38,7 @@ const Blog = () => {
   return (
     <main className="flex-1 container mx-auto px-6 py-8">
         <div className="mb-12">
-          <h1 className="font-display font-normal text-4xl mb-4">Blog</h1>
+          <h1 className="font-display font-normal text-4xl mb-4">Writings</h1>
           <p className="text-xl text-foreground">
             Ideas on AI, startups, and building things that matter.
           </p>

@@ -247,7 +247,7 @@ export const ROOMS: Record<RoomId, RoomMeta> = {
   blog: {
     id: "blog",
     route: "/blog",
-    label: "Blog",
+    label: "Writings",
     seat: "blog_chair",
     hitbox: { x: 1172, y: 234, width: 578, height: 366 },
   },
