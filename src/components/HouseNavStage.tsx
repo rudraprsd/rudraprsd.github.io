@@ -25,6 +25,7 @@ import {
 
 const STROKE = "#262626";
 const PAPER = "#FAF8F5";
+const HOUSE_OPACITY = 0.6;
 /** Sofa path indices (path113, path114, path116, path117, path119) filled opaque to hide stickman behind sofa. */
 const SOFA_OPAQUE_INDICES = new Set([0, 1, 3, 4, 6]);
 /** Blog chair shell indices (path178, path179) filled opaque to hide stickman thighs/torso inside chair. */
@@ -259,6 +260,7 @@ export default function HouseNavStage() {
             transform={HOUSE_OFFSET}
             fill="none"
             stroke={STROKE}
+            strokeOpacity={HOUSE_OPACITY}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={3}
@@ -279,6 +281,7 @@ export default function HouseNavStage() {
             transform={HOUSE_OFFSET}
             fill="none"
             stroke={STROKE}
+            strokeOpacity={HOUSE_OPACITY}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={3}
@@ -294,6 +297,7 @@ export default function HouseNavStage() {
             transform={HOUSE_OFFSET}
             fill="none"
             stroke={STROKE}
+            strokeOpacity={HOUSE_OPACITY}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={3}
@@ -340,6 +344,7 @@ export default function HouseNavStage() {
             transform={HOUSE_OFFSET}
             fill="none"
             stroke={STROKE}
+            strokeOpacity={HOUSE_OPACITY}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={4}
@@ -353,6 +358,7 @@ export default function HouseNavStage() {
             transform={HOUSE_OFFSET}
             fill="none"
             stroke={STROKE}
+            strokeOpacity={HOUSE_OPACITY}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={3}
@@ -376,6 +382,7 @@ export default function HouseNavStage() {
               textAnchor="middle"
               dominantBaseline="central"
               fill={STROKE}
+              fillOpacity={HOUSE_OPACITY}
               fontSize={44}
               className="font-display font-normal pointer-events-none"
             >
@@ -396,6 +403,7 @@ export default function HouseNavStage() {
               textAnchor="middle"
               dominantBaseline="central"
               fill={STROKE}
+              fillOpacity={HOUSE_OPACITY}
               fontSize={44}
               className="font-display font-normal pointer-events-none"
             >
@@ -407,6 +415,7 @@ export default function HouseNavStage() {
           <g
             transform={HOUSE_OFFSET}
             stroke={STROKE}
+            strokeOpacity={HOUSE_OPACITY}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={3}
