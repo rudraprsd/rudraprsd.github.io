@@ -1,14 +1,14 @@
 export default function TheBitterLesson() {
   return (
     <div className="space-y-6">
-      <p className="text-base leading-relaxed text-foreground">
+      <p className="text-[16px] leading-[1.7] font-normal text-foreground">
         The most effective approach in seventy years of AI research is the use of general methods
         that leverage computation. The central thesis —{' '}
         <a
           href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-accent hover:underline"
+          className="text-foreground underline hover:opacity-70"
         >
           The Bitter Lesson
         </a>{' '}
@@ -34,7 +34,7 @@ export default function TheBitterLesson() {
           },
         ].map(({ label, text }) => (
           <div key={label} className="p-4 rounded-xl border border-border bg-card space-y-2">
-            <p className="text-sm font-semibold text-accent">{label}</p>
+            <p className="text-sm font-semibold text-foreground">{label}</p>
             <p className="text-sm leading-relaxed text-foreground">{text}</p>
           </div>
         ))}
@@ -47,20 +47,20 @@ export default function TheBitterLesson() {
           Historical examples
         </p>
 
-        <p className="text-base leading-relaxed text-foreground">
+        <p className="text-[16px] leading-[1.7] font-normal text-foreground">
           <span className="font-semibold">Computer Chess:</span> Methods based on massive, deep
           search defeated the world champion in 1997, overcoming earlier methods that leveraged
           human understanding of the game's structure.
         </p>
 
-        <p className="text-base leading-relaxed text-foreground">
+        <p className="text-[16px] leading-[1.7] font-normal text-foreground">
           <span className="font-semibold">Computer Go:</span> Search and learning through self-play
           were applied effectively at scale. This shook the world. You can watch the documentary{' '}
           <a
             href="https://youtu.be/WXuK6gekU1Y"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-accent hover:underline"
+            className="text-foreground underline hover:opacity-70"
           >
             AlphaGo — The Movie
           </a>{' '}
@@ -69,7 +69,7 @@ export default function TheBitterLesson() {
           greatest achievement in the history of AI.
         </p>
 
-        <p className="text-base leading-relaxed text-foreground">
+        <p className="text-[16px] leading-[1.7] font-normal text-foreground">
           Similarly in <span className="font-semibold">speech recognition</span> and{' '}
           <span className="font-semibold">computer vision</span> — the same pattern holds.
         </p>

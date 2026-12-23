@@ -20,14 +20,14 @@ export default function AwesomeBZ() {
         </Button>
       </div>
 
-      <div className="space-y-6 text-muted-foreground">
-        <p className="text-lg leading-relaxed text-foreground">
+      <div className="space-y-6 text-foreground">
+        <p className="text-[16px] leading-[1.7] font-normal text-foreground">
          A modern, interactive tool for visualizing First Brillouin Zones and K-paths in reciprocal space. Built for researchers and students in condensed matter physics.
 
         </p>
 
-        <p className="text-lg leading-relaxed text-foreground">
-        Made by <a href="https://rudraprsd.github.io/" target="_blank" rel="noopener noreferrer">me </a>
+        <p className="text-[16px] leading-[1.7] font-normal text-foreground">
+        Made by <a href="https://rudraprsd.github.io/" target="_blank" rel="noopener noreferrer" className="underline hover:opacity-70">me </a>
 
         </p>
 

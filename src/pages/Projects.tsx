@@ -1,4 +1,3 @@
-import Navigation from "@/components/Navigation";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { projects } from "@/data/projects";
@@ -31,13 +30,10 @@ const Projects = () => {
   }, [sortOption, projects]);
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navigation />
-
-      <main className="flex-1 container mx-auto px-6 py-12">
+    <main className="flex-1 container mx-auto px-6 py-8">
         <div className="mb-12">
-          <h1 className="text-4xl font-bold mb-4">Projects</h1>
-          <p className="text-xl text-muted-foreground">
+          <h1 className="font-display font-normal text-4xl mb-4">Projects</h1>
+          <p className="text-xl text-foreground">
             Projects I've built across AI, software, and real-world problem solving.
           </p>
         </div>
@@ -62,13 +58,13 @@ const Projects = () => {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {sortedProjects.map((project) => (
             <Link key={project.id} to={`/projects/${project.id}`}>
-              <Card className="h-full hover:border-accent transition-all hover:shadow-lg cursor-pointer">
+              <Card className="h-full transition-all hover:shadow-md cursor-pointer">
                 <CardHeader>
-                  <div className="flex items-center gap-2 text-sm text-muted-foreground mb-2">
+                  <div className="flex items-center gap-2 text-sm text-foreground mb-2">
                     <Calendar className="w-4 h-4" />
                     <span>{project.date}</span>
                   </div>
-                  <CardTitle className="line-clamp-2">{project.title}</CardTitle>
+                  <CardTitle className="font-display font-normal line-clamp-2">{project.title}</CardTitle>
                   <CardDescription className="line-clamp-2">
                     {project.description}
                   </CardDescription>
@@ -76,7 +72,7 @@ const Projects = () => {
                 <CardContent>
                   <div className="flex flex-wrap gap-2">
                     {project.tags.map((tag) => (
-                      <Badge key={tag} variant="secondary">
+                      <Badge key={tag} variant="outline">
                         {tag}
                       </Badge>
                     ))}
@@ -87,13 +83,6 @@ const Projects = () => {
           ))}
         </div>
       </main>
-
-      <footer className="border-t border-border py-8">
-        <div className="container mx-auto px-6 text-center text-sm text-muted-foreground">
-          <p>&#169; 2026 Rudra Prasad Sahu. All Rights Reserved.</p>
-        </div>
-      </footer>
-    </div>
   );
 };
 

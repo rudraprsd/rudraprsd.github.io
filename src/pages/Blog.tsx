@@ -1,4 +1,3 @@
-import Navigation from "@/components/Navigation";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { blogs } from "@/data/blogs";
@@ -37,13 +36,10 @@ const Blog = () => {
   }, [sortOption, blogs]);
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navigation />
-
-      <main className="flex-1 container mx-auto px-6 py-12">
+    <main className="flex-1 container mx-auto px-6 py-8">
         <div className="mb-12">
-          <h1 className="text-4xl font-bold mb-4">Blog</h1>
-          <p className="text-xl text-muted-foreground">
+          <h1 className="font-display font-normal text-4xl mb-4">Writings</h1>
+          <p className="text-xl text-foreground">
             Ideas on AI, startups, and building things that matter.
           </p>
         </div>
@@ -68,13 +64,13 @@ const Blog = () => {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {sortedBlogs.map((blog) => (
             <Link key={blog.id} to={`/blog/${blog.id}`}>
-              <Card className="h-full hover:border-accent transition-all hover:shadow-lg cursor-pointer">
+              <Card className="h-full transition-all hover:shadow-md cursor-pointer">
                 <CardHeader>
-                  <div className="flex items-center gap-2 text-sm text-muted-foreground mb-2">
+                  <div className="flex items-center gap-2 text-sm text-foreground mb-2">
                     <Calendar className="w-4 h-4" />
                     <span>{blog.date}</span>
                   </div>
-                  <CardTitle className="line-clamp-2">{blog.title}</CardTitle>
+                  <CardTitle className="font-display font-normal line-clamp-2">{blog.title}</CardTitle>
                   <CardDescription className="line-clamp-2">
                     {blog.description}
                   </CardDescription>
@@ -82,7 +78,7 @@ const Blog = () => {
                 <CardContent>
                   <div className="flex flex-wrap gap-2">
                     {blog.tags.map((tag) => (
-                      <Badge key={tag} variant="secondary">
+                      <Badge key={tag} variant="outline">
                         {tag}
                       </Badge>
                     ))}
@@ -93,13 +89,6 @@ const Blog = () => {
           ))}
         </div>
       </main>
-
-      <footer className="border-t border-border py-8">
-        <div className="container mx-auto px-6 text-center text-sm text-muted-foreground">
-          <p>&#169; 2026 Rudra Prasad Sahu. All Rights Reserved.</p>
-        </div>
-      </footer>
-    </div>
   );
 };
 

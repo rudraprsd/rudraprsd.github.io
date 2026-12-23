@@ -20,14 +20,14 @@ export default function Matrapin() {
         </Button>
       </div>
 
-      <div className="space-y-6 text-muted-foreground">
-        <p className="text-lg leading-relaxed text-foreground">
+      <div className="space-y-6 text-foreground">
+        <p className="text-[16px] leading-[1.7] font-normal text-foreground">
         We don't remember your passwords. We just don't let you forget them. MatraPIN offers secure, memorable PINs in Odia, Telugu, Tamil, and Malayalam - with zero data storage.
 
         </p>
 
-        <p className="text-lg leading-relaxed text-foreground">
-        Made by me and <a href="https://sk-panigrahi.github.io/" target="_blank" rel="noopener noreferrer">Suraj </a>
+        <p className="text-[16px] leading-[1.7] font-normal text-foreground">
+        Made by me and <a href="https://sk-panigrahi.github.io/" target="_blank" rel="noopener noreferrer" className="underline hover:opacity-70">Suraj </a>
 
         </p>
 

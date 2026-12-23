@@ -16,8 +16,8 @@ export default function BookmarkClassifier() {
         </Button>
       </div>
 
-      <div className="space-y-6 text-muted-foreground">
-        <p className="text-lg leading-relaxed text-foreground">
+      <div className="space-y-6 text-foreground">
+        <p className="text-[16px] leading-[1.7] font-normal text-foreground">
           Classify your bookmarks into different categories automatically using machine learning.
           This project takes a browser bookmarks HTML file, parses it, and categorizes links using
           NLP techniques and classification models.
@@ -70,10 +70,10 @@ export default function BookmarkClassifier() {
                 of the matrix led to poor performance across all models.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm mt-2">
-                <div className="bg-muted p-2 rounded">Multinomial NB: 20.0%</div>
-                <div className="bg-muted p-2 rounded">Logistic Reg: 37.5%</div>
-                <div className="bg-muted p-2 rounded">Linear SVC: 45.0%</div>
-                <div className="bg-muted p-2 rounded">Random Forest: 40.0%</div>
+                <div className="border border-border bg-background p-2 rounded">Multinomial NB: 20.0%</div>
+                <div className="border border-border bg-background p-2 rounded">Logistic Reg: 37.5%</div>
+                <div className="border border-border bg-background p-2 rounded">Linear SVC: 45.0%</div>
+                <div className="border border-border bg-background p-2 rounded">Random Forest: 40.0%</div>
               </div>
             </div>
 
@@ -84,22 +84,22 @@ export default function BookmarkClassifier() {
                 text feature. This significantly improved semantic understanding.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm mt-2">
-                <div className="bg-muted p-2 rounded">Logistic Reg: 52.5%</div>
-                <div className="bg-muted p-2 rounded">Linear SVC: 57.5%</div>
-                <div className="bg-muted p-2 rounded">Random Forest: 47.5%</div>
+                <div className="border border-border bg-background p-2 rounded">Logistic Reg: 52.5%</div>
+                <div className="border border-border bg-background p-2 rounded">Linear SVC: 57.5%</div>
+                <div className="border border-border bg-background p-2 rounded">Random Forest: 47.5%</div>
               </div>
             </div>
 
-            <div className="border-l-2 border-green-500 pl-4 space-y-2">
+            <div className="border-l-2 border-foreground pl-4 space-y-2">
               <h4 className="font-medium text-foreground">Phase 3: Feature Engineering</h4>
               <p>
                 Added domain names as One-Hot Encoded vectors to the embeddings. This hybrid approach 
                 yielded the best results for Logistic Regression.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm mt-2">
-                <div className="bg-green-100 dark:bg-green-900/20 p-2 rounded font-medium">Logistic Reg: 62.5%</div>
-                <div className="bg-muted p-2 rounded">Linear SVC: 55.0%</div>
-                <div className="bg-muted p-2 rounded">Random Forest: 37.5%</div>
+                <div className="border border-foreground bg-background p-2 rounded font-semibold">Logistic Reg: 62.5%</div>
+                <div className="border border-border bg-background p-2 rounded">Linear SVC: 55.0%</div>
+                <div className="border border-border bg-background p-2 rounded">Random Forest: 37.5%</div>
               </div>
             </div>
           </div>

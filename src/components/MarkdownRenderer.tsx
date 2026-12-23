@@ -1,6 +1,4 @@
 import ReactMarkdown from "react-markdown";
-import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
-import { oneDark } from "react-syntax-highlighter/dist/esm/styles/prism";
 import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 
@@ -15,24 +13,14 @@ const MarkdownRenderer = ({ content }: MarkdownRendererProps) => {
         remarkPlugins={[remarkGfm]}
         rehypePlugins={[rehypeRaw]}
         components={{
-          code({ node, inline, className, children, ...props }: any) {
+          code({ inline, className, children, ...props }) {
             const match = /language-(\w+)/.exec(className || "");
             return !inline && match ? (
-              <SyntaxHighlighter
-                style={oneDark}
-                language={match[1]}
-                PreTag="div"
-                customStyle={{
-                  borderRadius: "0.75rem",
-                  padding: "1.5rem",
-                  fontSize: "0.875rem",
-                  marginTop: "1rem",
-                  marginBottom: "1rem",
-                }}
-                {...props}
-              >
-                {String(children).replace(/\n$/, "")}
-              </SyntaxHighlighter>
+              <pre className="border border-border bg-background text-foreground rounded-lg p-4 text-sm font-mono overflow-x-auto my-4">
+                <code className={className} {...props}>
+                  {String(children).replace(/\n$/, "")}
+                </code>
+              </pre>
             ) : (
               <code className={className} {...props}>
                 {children}
