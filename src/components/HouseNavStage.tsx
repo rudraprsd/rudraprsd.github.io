@@ -358,7 +358,6 @@ export default function HouseNavStage() {
             transform={HOUSE_OFFSET}
             fill="none"
             stroke={STROKE}
-            strokeOpacity={HOUSE_OPACITY}
             strokeLinecap="round"
             strokeLinejoin="round"
             strokeWidth={3}
@@ -382,7 +381,6 @@ export default function HouseNavStage() {
               textAnchor="middle"
               dominantBaseline="central"
               fill={STROKE}
-              fillOpacity={HOUSE_OPACITY}
               fontSize={44}
               className="font-display font-normal pointer-events-none"
             >
@@ -403,7 +401,6 @@ export default function HouseNavStage() {
               textAnchor="middle"
               dominantBaseline="central"
               fill={STROKE}
-              fillOpacity={HOUSE_OPACITY}
               fontSize={44}
               className="font-display font-normal pointer-events-none"
             >
