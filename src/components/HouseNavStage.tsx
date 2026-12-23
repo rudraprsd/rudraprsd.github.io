@@ -26,7 +26,12 @@ const STROKE = "#262626";
 /** Constant walking speed in SVG viewBox units per second. */
 const WALK_SPEED = 480;
 /** Radians of stride cycle per SVG unit traveled. */
-const STRIDE_FREQ = 0.055;
+const STRIDE_FREQ = 0.022;
+
+const PROJECTS_ROOM_PATHS = PROJECTS_PATHS.slice(0, -1);
+const PROJECTS_SIGNPOST_PATH = PROJECTS_PATHS[PROJECTS_PATHS.length - 1];
+const BLOG_ROOM_PATHS = BLOG_PATHS.slice(0, -1);
+const BLOG_SIGNPOST_PATH = BLOG_PATHS[BLOG_PATHS.length - 1];
 
 function segmentLength(a: WaypointId, b: WaypointId): number {
   const pa = WAYPOINTS[a];
@@ -243,21 +248,6 @@ export default function HouseNavStage() {
           {renderInteractiveRoom("blog")}
           {renderInteractiveRoom("about")}
 
-          {/* House walls & roof (layer4) */}
-          <g
-            transform={HOUSE_OFFSET}
-            fill="none"
-            stroke={STROKE}
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            strokeWidth={4}
-            pointerEvents="none"
-          >
-            {WALL_PATHS.map((d, idx) => (
-              <path key={idx} d={d} />
-            ))}
-          </g>
-
           {/* Decorative Garage (layer5: car, stairs, door, opener) */}
           <g
             transform={HOUSE_OFFSET}
@@ -293,7 +283,7 @@ export default function HouseNavStage() {
             ))}
           </g>
 
-          {/* Projects room (layer6) & Blog room (layer7) */}
+          {/* Projects room (layer6 without signpost) & Blog room (layer7 without signpost) */}
           <g
             transform={HOUSE_OFFSET}
             fill="none"
@@ -303,12 +293,59 @@ export default function HouseNavStage() {
             strokeWidth={3}
             pointerEvents="none"
           >
-            {PROJECTS_PATHS.map((d, idx) => (
+            {PROJECTS_ROOM_PATHS.map((d, idx) => (
               <path key={`p-${idx}`} d={d} />
             ))}
-            {BLOG_PATHS.map((d, idx) => (
+            {BLOG_ROOM_PATHS.map((d, idx) => (
               <path key={`b-${idx}`} d={d} />
             ))}
+          </g>
+
+          {/* Animated Stickman */}
+          <Stickman
+            x={x}
+            y={y}
+            walkPhase={walkPhase}
+            facing={facing}
+            climbFactor={climbFactor}
+            pose={pose}
+          />
+
+          {/* Opaque center hallway wall behind Projects & Blog signposts */}
+          <rect
+            x={765}
+            y={233}
+            width={407}
+            height={367}
+            fill="#FAF8F5"
+            pointerEvents="none"
+          />
+
+          {/* House walls & roof (layer4) + signpost outlines above opaque wall */}
+          <g
+            transform={HOUSE_OFFSET}
+            fill="none"
+            stroke={STROKE}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth={4}
+            pointerEvents="none"
+          >
+            {WALL_PATHS.map((d, idx) => (
+              <path key={idx} d={d} />
+            ))}
+          </g>
+          <g
+            transform={HOUSE_OFFSET}
+            fill="none"
+            stroke={STROKE}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth={3}
+            pointerEvents="none"
+          >
+            <path d={PROJECTS_SIGNPOST_PATH} />
+            <path d={BLOG_SIGNPOST_PATH} />
           </g>
 
           {/* Signpost labels in Caprasimo + clickable overlays for signposts */}
@@ -351,16 +388,6 @@ export default function HouseNavStage() {
               Blog
             </text>
           </g>
-
-          {/* Animated Stickman */}
-          <Stickman
-            x={x}
-            y={y}
-            walkPhase={walkPhase}
-            facing={facing}
-            climbFactor={climbFactor}
-            pose={pose}
-          />
 
           {/* Living room sofa rendered above stickman for natural seated occlusion */}
           <g
